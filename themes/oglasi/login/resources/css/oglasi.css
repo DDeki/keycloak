@@ -1,0 +1,342 @@
+/* Login theme for the Kvadrat portal (realm "oglasi"): colors and type follow frontend/src/styles.css. */
+
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../fonts/inter-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308,
+    U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+    U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --accent: #234d3c;
+  --accent-dark: #193d2e;
+  --sage: #b5c9af;
+  --background: #f7f6ef;
+  --paper: #fff;
+  --line: #e5e8e2;
+  --ink: #25352d;
+  --muted: #65736a;
+  --danger: #a3412c;
+
+  --pf-global--FontFamily--sans-serif: 'Inter Variable', Arial, Helvetica, sans-serif;
+  --pf-global--FontFamily--heading--sans-serif: var(--pf-global--FontFamily--sans-serif);
+  --pf-global--primary-color--100: var(--accent);
+  --pf-global--primary-color--200: var(--accent-dark);
+  --pf-global--link--Color: var(--accent);
+  --pf-global--link--Color--hover: var(--accent-dark);
+  --pf-global--Color--100: var(--ink);
+  --pf-global--Color--200: var(--muted);
+}
+
+.login-pf body {
+  background: var(--background);
+  color: var(--ink);
+  font-family: var(--pf-global--FontFamily--sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+.login-pf body,
+.login-pf h1,
+.login-pf h2,
+.login-pf label,
+.login-pf input,
+.login-pf button,
+.login-pf .btn {
+  font-family: var(--pf-global--FontFamily--sans-serif);
+}
+
+.login-pf a {
+  color: var(--accent);
+}
+
+.login-pf a:hover {
+  color: var(--accent-dark);
+}
+
+/* Header: the "kvadrat." wordmark from the site header (set as the realm's HTML display name). */
+#kc-header {
+  color: var(--ink);
+}
+
+#kc-header-wrapper {
+  padding: 56px 10px 24px;
+  text-transform: none;
+  letter-spacing: normal;
+  text-align: center;
+}
+
+.kc-brand {
+  display: inline-block;
+  color: var(--ink);
+  font-size: 36px;
+  font-weight: 750;
+  letter-spacing: -1.7px;
+  line-height: 1;
+}
+
+.kc-brand-dot {
+  color: var(--accent);
+}
+
+/* Card */
+.card-pf {
+  max-width: 440px;
+  padding: 8px 32px 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  box-shadow: 0 18px 40px rgba(37, 53, 45, 0.08);
+}
+
+.login-pf-page .login-pf-header {
+  margin-bottom: 18px;
+}
+
+h1#kc-page-title {
+  margin: 18px 0 0;
+  color: var(--ink);
+  font-size: 23px;
+  font-weight: 650;
+  letter-spacing: -0.6px;
+  text-align: left;
+}
+
+/* Fields */
+.login-pf .pf-c-form__label,
+.login-pf .pf-c-form__label-text,
+.login-pf .control-label {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.login-pf-page .form-group {
+  margin-bottom: 16px;
+}
+
+.login-pf .pf-c-form-control,
+.login-pf .form-control {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.login-pf .pf-c-form-control:hover {
+  border-color: #c9d0c7;
+}
+
+.login-pf .pf-c-form-control:focus,
+.login-pf .form-control:focus {
+  border-color: var(--accent);
+  outline: 2px solid rgba(35, 77, 60, 0.18);
+  outline-offset: 0;
+  box-shadow: none;
+}
+
+.login-pf .pf-c-form-control[aria-invalid='true'] {
+  border-color: var(--danger);
+  background-image: none;
+}
+
+.login-pf .pf-c-form__helper-text.pf-m-error,
+.login-pf .required {
+  color: var(--danger);
+}
+
+/* Password field with the show/hide button attached on the right. */
+.login-pf .pf-c-input-group .pf-c-form-control {
+  border-right: 0;
+  border-radius: 5px 0 0 5px;
+}
+
+.login-pf .pf-c-input-group .pf-c-button.pf-m-control {
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 0 5px 5px 0;
+  background: var(--paper);
+  color: var(--muted);
+}
+
+.login-pf .pf-c-input-group .pf-c-button.pf-m-control::after {
+  border: 0;
+}
+
+.login-pf .pf-c-input-group {
+  border-radius: 5px;
+}
+
+.login-pf .pf-c-input-group:focus-within {
+  outline: 2px solid rgba(35, 77, 60, 0.18);
+}
+
+.login-pf .pf-c-input-group .pf-c-form-control:focus {
+  outline: 0;
+}
+
+.login-pf .pf-c-input-group:focus-within .pf-c-form-control,
+.login-pf .pf-c-input-group:focus-within .pf-c-button.pf-m-control {
+  border-color: var(--accent);
+}
+
+/* Buttons */
+.login-pf-page .btn-primary,
+.login-pf .pf-c-button.pf-m-primary {
+  min-height: 46px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-pf-page .btn-primary:hover,
+.login-pf-page .btn-primary:focus,
+.login-pf .pf-c-button.pf-m-primary:hover,
+.login-pf .pf-c-button.pf-m-primary:focus {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.login-pf-page .btn-default,
+.login-pf .pf-c-button.pf-m-secondary {
+  min-height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.login-pf .pf-c-button.pf-m-secondary::after {
+  border: 0;
+}
+
+.login-pf button:focus-visible,
+.login-pf a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Remember me and forgot password */
+#kc-form-options span,
+#kc-form-options label,
+.login-pf-settings {
+  font-size: 13px;
+}
+
+.login-pf input[type='checkbox'] {
+  accent-color: var(--accent);
+}
+
+/* Alerts */
+.login-pf .pf-c-alert {
+  border: 0;
+  border-radius: 5px;
+  box-shadow: none;
+  background: #eef2ec;
+  --pf-c-alert--BorderTopColor: transparent;
+}
+
+.login-pf .pf-c-alert.pf-m-danger {
+  background: #f8ebe7;
+}
+
+.login-pf .pf-c-alert.pf-m-danger .pf-c-alert__icon,
+.login-pf .pf-c-alert.pf-m-danger .pf-c-alert__title {
+  color: var(--danger);
+}
+
+.login-pf .pf-c-alert.pf-m-success .pf-c-alert__icon,
+.login-pf .pf-c-alert.pf-m-info .pf-c-alert__icon {
+  color: var(--accent);
+}
+
+.login-pf .pf-c-alert__title {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Re-authentication: the remembered username */
+#kc-attempted-username {
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Info area below the form ("Nemate nalog? Registrujte se") */
+.login-pf-page .login-pf-signup,
+#kc-info-wrapper {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+#kc-info-wrapper {
+  padding: 16px 0 0;
+  border-top: 1px solid var(--line);
+  background: none;
+}
+
+.login-pf p,
+.login-pf .instruction {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Social providers (Google, Apple) when they are enabled */
+.kc-social-section hr {
+  border-color: var(--line);
+}
+
+.login-pf .kc-social-item {
+  border-radius: 5px;
+}
+
+@media (max-width: 767px) {
+  .login-pf body {
+    background: var(--background);
+  }
+
+  #kc-header {
+    text-align: center;
+  }
+
+  #kc-header-wrapper {
+    padding: 32px 10px 18px;
+    color: var(--ink);
+    font-size: inherit;
+    font-weight: inherit;
+  }
+
+  .kc-brand {
+    font-size: 30px;
+  }
+
+  .login-pf-page .card-pf {
+    margin: 0 16px;
+    padding: 4px 20px 24px;
+    border: 1px solid var(--line);
+    box-shadow: none;
+  }
+}
