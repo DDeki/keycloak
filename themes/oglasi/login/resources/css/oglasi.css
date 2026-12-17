@@ -68,7 +68,7 @@
   color: var(--accent-dark);
 }
 
-/* Header: the "vrednost." wordmark from the site header (set as the realm's HTML display name). */
+/* Header: the "vrednost.rs" wordmark from the site header (set as the realm's HTML display name). */
 #kc-header {
   color: var(--ink);
 }
@@ -87,6 +87,11 @@
   font-weight: 750;
   letter-spacing: -1.7px;
   line-height: 1;
+}
+
+.kc-brand-suffix {
+  color: var(--brand-suffix);
+  font-weight: 590;
 }
 
 .kc-brand-dot {
