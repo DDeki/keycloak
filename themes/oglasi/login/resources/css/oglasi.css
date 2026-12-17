@@ -1,4 +1,4 @@
-/* Login theme for the Kvadrat portal (realm "oglasi"): colors and type follow frontend/src/styles.css. */
+/* Login theme for the Vrednost.rs portal (realm "oglasi"): colors and type follow frontend/src/styles.css. */
 
 @font-face {
   font-family: 'Inter Variable';
@@ -22,6 +22,7 @@
 }
 
 :root {
+  --brand-suffix: #50795f;
   --accent: #234d3c;
   --accent-dark: #193d2e;
   --sage: #b5c9af;
@@ -67,7 +68,7 @@
   color: var(--accent-dark);
 }
 
-/* Header: the "kvadrat." wordmark from the site header (set as the realm's HTML display name). */
+/* Header: the "vrednost." wordmark from the site header (set as the realm's HTML display name). */
 #kc-header {
   color: var(--ink);
 }
@@ -82,20 +83,26 @@
 .kc-brand {
   display: inline-block;
   color: var(--ink);
-  font-size: 36px;
+  font-size: 42px;
   font-weight: 750;
   letter-spacing: -1.7px;
   line-height: 1;
 }
 
 .kc-brand-dot {
-  color: var(--accent);
+  display: inline-block;
+  width: 0.17em;
+  height: 0.17em;
+  margin-inline: 0.1em 0;
+  overflow: hidden;
+  background: var(--brand-suffix);
+  color: transparent;
 }
 
 /* Card */
 .card-pf {
-  max-width: 440px;
-  padding: 8px 32px 28px;
+  max-width: 500px;
+  padding: 12px 40px 34px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--paper);
@@ -109,7 +116,7 @@
 h1#kc-page-title {
   margin: 18px 0 0;
   color: var(--ink);
-  font-size: 23px;
+  font-size: 26px;
   font-weight: 650;
   letter-spacing: -0.6px;
   text-align: left;
@@ -120,7 +127,7 @@ h1#kc-page-title {
 .login-pf .pf-c-form__label-text,
 .login-pf .control-label {
   color: var(--ink);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -130,13 +137,13 @@ h1#kc-page-title {
 
 .login-pf .pf-c-form-control,
 .login-pf .form-control {
-  height: 44px;
-  padding: 0 12px;
+  height: 48px;
+  padding: 0 14px;
   border: 1px solid var(--line);
   border-radius: 5px;
   background: var(--paper);
   color: var(--ink);
-  font-size: 14px;
+  font-size: 16px;
   box-shadow: none;
 }
 
@@ -169,7 +176,7 @@ h1#kc-page-title {
 }
 
 .login-pf .pf-c-input-group .pf-c-button.pf-m-control {
-  height: 44px;
+  height: 48px;
   border: 1px solid var(--line);
   border-radius: 0 5px 5px 0;
   background: var(--paper);
@@ -200,12 +207,12 @@ h1#kc-page-title {
 /* Buttons */
 .login-pf-page .btn-primary,
 .login-pf .pf-c-button.pf-m-primary {
-  min-height: 46px;
+  min-height: 50px;
   border: 0;
   border-radius: 5px;
   background: var(--accent);
   color: #fff;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -219,7 +226,7 @@ h1#kc-page-title {
 
 .login-pf-page .btn-default,
 .login-pf .pf-c-button.pf-m-secondary {
-  min-height: 46px;
+  min-height: 50px;
   border: 1px solid var(--line);
   border-radius: 5px;
   background: var(--paper);
@@ -241,7 +248,7 @@ h1#kc-page-title {
 #kc-form-options span,
 #kc-form-options label,
 .login-pf-settings {
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .login-pf input[type='checkbox'] {
@@ -273,7 +280,7 @@ h1#kc-page-title {
 
 .login-pf .pf-c-alert__title {
   color: var(--ink);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
 }
 
@@ -288,7 +295,7 @@ h1#kc-page-title {
 .login-pf-page .login-pf-signup,
 #kc-info-wrapper {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 
 #kc-info-wrapper {
@@ -300,7 +307,7 @@ h1#kc-page-title {
 .login-pf p,
 .login-pf .instruction {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.6;
 }
 
@@ -330,7 +337,7 @@ h1#kc-page-title {
   }
 
   .kc-brand {
-    font-size: 30px;
+    font-size: 34px;
   }
 
   .login-pf-page .card-pf {
