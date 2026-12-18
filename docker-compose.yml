@@ -3,9 +3,10 @@ services:
     image: quay.io/keycloak/keycloak:24.0.5
     container_name: keycloak
     command:
-      start-dev --http-port=8180 --http-relative-path=/auth --import-realm
+      start-dev --http-port=8180 --http-relative-path=/auth --import-realm --spi-events-listener-email-include-events=UPDATE_PASSWORD
       # --spi-theme-static-max-age=-1 --spi-theme-cache-themes=false --spi-theme-cache-templates=false
     environment:
+      TZ: Europe/Belgrade
       KEYCLOAK_ADMIN: admin
       KEYCLOAK_ADMIN_PASSWORD: admin
     volumes:
