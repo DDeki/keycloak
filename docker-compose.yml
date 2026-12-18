@@ -15,6 +15,12 @@ services:
     ports:
       - "8180:8180"
     restart: unless-stopped
-
+    networks:
+      - keycloak_network
 volumes:
   keycloak_data:
+
+
+networks:
+  keycloak_network:
+    external: true
