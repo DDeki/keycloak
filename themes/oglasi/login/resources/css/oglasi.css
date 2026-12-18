@@ -118,13 +118,31 @@
   margin-bottom: 18px;
 }
 
+/* Forms with required fields put a note column before the title; stack both, title first. */
+.login-pf-page .login-pf-header > div:has(> .subtitle) {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-pf-page .login-pf-header [class*="col-"] {
+  float: none;
+  width: auto;
+  padding: 0;
+}
+
+.login-pf-page .login-pf-header .subtitle {
+  order: 1;
+  margin-top: 6px;
+  text-align: center;
+}
+
 h1#kc-page-title {
   margin: 18px 0 0;
   color: var(--ink);
   font-size: 26px;
   font-weight: 650;
   letter-spacing: -0.6px;
-  text-align: left;
+  text-align: center;
 }
 
 /* Fields */
@@ -303,8 +321,13 @@ h1#kc-page-title {
   font-size: 14px;
 }
 
+/* The base theme pulls this block 30px into the card's bottom padding; the sides match the card's. */
+#kc-info {
+  margin: 20px -40px 0;
+}
+
 #kc-info-wrapper {
-  padding: 16px 0 0;
+  padding: 16px 40px 0;
   border-top: 1px solid var(--line);
   background: none;
 }
@@ -350,5 +373,13 @@ h1#kc-page-title {
     padding: 4px 20px 24px;
     border: 1px solid var(--line);
     box-shadow: none;
+  }
+
+  #kc-info {
+    margin: 20px -20px 0;
+  }
+
+  #kc-info-wrapper {
+    padding: 16px 20px 0;
   }
 }
